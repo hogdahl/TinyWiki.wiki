@@ -1,7 +1,7 @@
 # TinyWiki is as it sounds a tiny wiki.
 
 The program is written for nodejs.
-But its more like a code base for node applications needing a web interface.
+But its more like a code base for node applications needing a web interface than a regular wiki.
 Whats often is lacking in applications is the possibility to add help and documentation on demand.
 TinyWiki is built just for that.
 The editor is pure HTML and has a number of often used tags insert able by buttons.
